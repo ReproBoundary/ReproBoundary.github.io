@@ -4,14 +4,14 @@ This repository publishes the ReproBoundary benchmark website at
 <https://reproboundary.github.io/>.
 
 [Website](https://reproboundary.github.io/) ·
-[Benchmark code](https://github.com/ReproBoundary/ReproBoundary) ·
+[Benchmark code](https://github.com/AMinerOrg/ReproBoundary) ·
 [Execution traces](https://huggingface.co/datasets/SupingSun/ReproBoundary-Execution-Trajectories) ·
 [Submit a run](SUBMIT_A_RUN.md)
 
 The site presents the paper abstract and results, original construction figure,
 failure analysis, 47-task explorer, and compact submission instructions. The
 benchmark runner, frozen task contracts, and evaluators are maintained in the
-[main repository](https://github.com/ReproBoundary/ReproBoundary); large paper
+[main repository](https://github.com/AMinerOrg/ReproBoundary); large paper
 and trajectory files remain on Hugging Face.
 
 ## Repository contents
